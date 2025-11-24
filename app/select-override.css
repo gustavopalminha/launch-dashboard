@@ -1,0 +1,4 @@
+[data-slot="select-item"]:hover,
+[data-slot="select-item"]:focus {
+  background-color: var(--app-select-hover) !important;
+}

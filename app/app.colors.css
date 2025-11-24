@@ -1,0 +1,21 @@
+:root {
+  /* App custom colors */
+  --app-status-success: #1E9D1E;
+  --app-status-failure: #E3595C;
+  --app-status-upcoming: #EA9935;
+  --app-counter-primary: #007FFF;
+  --app-details-bg: #F1F1F1;
+  --app-no-results-text: #424242;
+  --app-search-bg: #FFFFFF;
+  --app-card-bg: #FFFFFF;
+  --app-detail-label: #000000;
+  --app-select-hover: #F5F5F5;
+}
+
+.dark {
+  --app-search-bg: #343434;
+  --app-card-bg: #333333;
+  --app-details-bg: #000000;
+  --app-detail-label: #9A9A9A;
+  --app-select-hover: #424242;
+}
