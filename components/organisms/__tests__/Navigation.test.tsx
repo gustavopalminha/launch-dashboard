@@ -8,7 +8,7 @@ jest.mock('../../../hooks/use-theme', () => ({
 describe('Navigation', () => {
   it('renders brand name', () => {
     render(<Navigation />);
-    expect(screen.getByText(/untile/i)).toBeInTheDocument();
+    expect(screen.getByText(/SpaceX/i)).toBeInTheDocument();
   });
 
   it('renders navigation links', () => {

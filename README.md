@@ -2,15 +2,24 @@
 
 A modern Mission Control Dashboard for exploring SpaceX launches, built with Next.js, TypeScript, and Tailwind CSS.
 
+![SpaceX Launch Dashboard Preview](docs/home_preview.png)
+
 ## Features
 
 ✅ **Launch List** - Browse all SpaceX launches with pagination
+
 ✅ **Search & Filter** - Search by name and filter by status (success/failure/upcoming)
+
 ✅ **Launch Details** - Expandable cards with mission details, rocket info, and media links
+
 ✅ **Favorites** - Save favorite launches with localStorage persistence
+
 ✅ **Dark Mode** - Toggle between light and dark themes
+
 ✅ **Animations** - Smooth transitions and micro-interactions
+
 ✅ **Responsive Design** - Works on all screen sizes
+
 ✅ **E2E Tests** - Comprehensive Playwright test coverage
 
 ## Tech Stack
